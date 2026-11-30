@@ -29,7 +29,7 @@ Currently serving as the **Chairperson of TLE MEC** (Competitive Programming Tea
 
 ## 📁 Featured Projects
 
-### 🤖 [deconstruct.ai](https://github.com/ASP-31/deconstruct.ai) *(In Development)*
+### 🤖 [deconstruct.ai](https://github.com/ASP-31/deconstruct.ai) 
 * **Description:** An AI-powered reverse-engineering dashboard that ingests full codebases, maps dependencies, and automatically generates interactive architectural slide decks, performance analysis, and contextual code walkthroughs.
 * **Stack:** Next.js, Monaco Editor, Gemini API.
 
