@@ -1,7 +1,7 @@
 # Hi, I'm Arjun S Pai 👋
 
 **Full-stack + ML engineer building AI-powered developer tools.**
-Chairperson of [TLE MEC](https://github.com/ASP-31) · Founder of **MINT** (web dev & digital marketing agency) · 3rd-year B.Tech CSE @ Govt. Model Engineering College, Kochi
+Chairperson of [TLE MEC](https://github.com/ASP-31) · CTO of **MINT** (web dev & digital marketing agency) · 3rd-year B.Tech CSE @ Govt. Model Engineering College, Kochi
 
 <!-- Add if job hunting: **Open to internships** → asp31.2006@gmail.com -->
 
